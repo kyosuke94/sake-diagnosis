@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    @apply antialiased;
+  }
+  body {
+    @apply min-h-screen bg-washi text-sumi;
+    background-image: radial-gradient(
+        ellipse 120% 80% at 50% -20%,
+        rgba(196, 165, 116, 0.12),
+        transparent 55%
+      ),
+      radial-gradient(
+        ellipse 80% 50% at 100% 100%,
+        rgba(30, 58, 95, 0.06),
+        transparent 50%
+      );
+  }
+}
